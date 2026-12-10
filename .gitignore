@@ -1,0 +1,23 @@
+cat << 'EOF' > .gitignore
+.env
+*.local
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.log
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+node_modules/
+dist/
+dist-ssr/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+EOF
+
+rm -rf Linda-Sonrisa-Core/.git \
+       linda-sonrisa-python/.git \
+       frontend-web-linda-sonrisa/.git
