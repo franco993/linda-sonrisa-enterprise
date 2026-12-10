@@ -1,0 +1,30 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: backend-core-java
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3306/linda_sonrisa?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Santiago}
+    username: ${SPRING_DATASOURCE_USERNAME:root}
+    password: ${SPRING_DATASOURCE_PASSWORD:Rheu1sjx8$}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 6
+      minimum-idle: 2
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  security:
+    jwt-secret: ${JWT_SECRET:c2VjcmV0YS1saW5kYS1zb25yaXNhLTIwMjYtY2xhdmUtc3VwZXItc2VndXJhLWRlLTI1Ni1iaXRz}
+    jwt-expiration-ms: 86400000
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
